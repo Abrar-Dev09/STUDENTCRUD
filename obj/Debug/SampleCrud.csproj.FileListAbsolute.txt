@@ -1,0 +1,11 @@
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.csproj.AssemblyReference.cache
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.Properties.Resources.resources
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.csproj.GenerateResource.cache
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.csproj.CoreCompileInputs.cache
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\bin\Debug\SampleCrud.exe.config
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\bin\Debug\SampleCrud.exe
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\bin\Debug\SampleCrud.pdb
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.exe
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.pdb
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.exe.config
+C:\Users\Abrar Kabir\OneDrive\Desktop\C#\Projects\SampleCrud\SampleCrud\obj\Debug\SampleCrud.StudentCRUD.resources
